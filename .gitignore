@@ -3,7 +3,7 @@
 *.so
 *.so.*
 
-bytebuf_app
+bytebuf
 cutfield
 grep
 *.out
