@@ -1,0 +1,16 @@
+*.o
+*.a
+*.so
+*.so.*
+
+bytebuf_app
+cutfield
+grep
+*.out
+
+*.dSYM/
+
+.DS_Store
+*.swp
+*~
+.vscode/
